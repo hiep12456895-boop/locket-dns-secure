@@ -1,0 +1,6 @@
+name=NightMarket Locket
+#!desc=Locket Basic Network Module
+#!system=ios
+
+[Rule]
+DOMAIN-SUFFIX,locketcamera.com,DIREC
